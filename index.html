@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benchaura - Student Video Call</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Benchaura</div>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Join Room</a></li>
+                <li><a href="#">Create Room</a></li>
+                <li><a href="#">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- Main App -->
+    <main class="app-container">
+
+        <!-- Video Section -->
+        <section class="video-section">
+
+            <div class="video-grid">
+
+                <div class="video-card">
+                    <video autoplay muted></video>
+                    <p class="username">You</p>
+                </div>
+
+                <div class="video-card">
+                    <video autoplay></video>
+                    <p class="username">Student 1</p>
+                </div>
+
+                <div class="video-card">
+                    <video autoplay></video>
+                    <p class="username">Student 2</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Chat Section -->
+        <aside class="chat-section">
+
+            <div class="chat-header">
+                <h3>Room Chat</h3>
+            </div>
+
+            <div class="chat-messages">
+                <p><strong>Rahul:</strong> Hello everyone!</p>
+                <p><strong>Aman:</strong> Let's start the discussion.</p>
+            </div>
+
+            <div class="chat-input">
+                <input type="text" placeholder="Type a message...">
+                <button>Send</button>
+            </div>
+
+        </aside>
+
+    </main>
+
+
+    <!-- Call Controls -->
+    <footer class="controls">
+
+        <button class="control-btn">🎤 Mute</button>
+        <button class="control-btn">📷 Camera</button>
+        <button class="control-btn leave">Leave</button>
+        <button class="control-btn">💬 Chat</button>
+
+    </footer>
+
+</body>
+</html>
